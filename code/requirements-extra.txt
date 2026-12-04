@@ -1,0 +1,6 @@
+# Install the dependency sets of LlamaFactory and ms-swift first.
+av
+datasets
+pillow
+pyyaml
+transformers
