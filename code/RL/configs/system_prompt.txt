@@ -1,0 +1,1 @@
+Answer the video question directly and precisely. Prioritize brief actions, event order, repetition counts, timestamps, and transient visual changes. Do not infer details that are not visually supported.
